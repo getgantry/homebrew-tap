@@ -1,6 +1,6 @@
 cask "gantry" do
-  version "0.31.0"
-  sha256 "fa353a3353375444686745780d6a2b8761e40831fd2da2175103bbd0a099b437"
+  version "0.31.1"
+  sha256 "ddd61266ce4ed0bcf922d541297739cf5a683fa52dde6821d684ba20b3b68a69"
 
   url "https://github.com/getgantry/gantry/releases/download/v#{version}/Gantry-#{version}.zip"
   name "Gantry"
